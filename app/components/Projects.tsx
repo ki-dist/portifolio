@@ -32,7 +32,7 @@ export default function Projects() {
       <h3 className="text-3xl font-bold mb-6">Projects</h3>
       <div className="grid md:grid-cols-2 gap-6">
         {projects.map((proj, idx) => (
-          <div key={idx} className="p-6 bg-gray-100 dark:bg-gray-700 rounded-md shadow-md">
+          <div key={idx} className="p-6 bg-gray-100 dark:bg-white-700 rounded-md shadow-md">
             <h4 className="text-xl font-semibold">{proj.title}</h4>
             <p className="text-gray-500 italic">{proj.tech}</p>
             <p className="mt-2 text-gray-700 dark:text-gray-300">{proj.desc}</p>

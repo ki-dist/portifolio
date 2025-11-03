@@ -1,27 +1,21 @@
-import Navbar from "./components/Navbar";
-import Hero from "./components/Hero";
 import About from "./components/About";
 import Experience from "./components/Experience";
-import Skills from "./components/Skills";
 import Projects from "./components/Projects";
+import Skills from "./components/Skills";
 import Education from "./components/Education";
 import Contact from "./components/Contact";
-import Footer from "./components/Footer";
+import Hero from "./components/Hero";
 
 export default function Page() {
   return (
     <>
-      <Navbar />
-      <main className="pt-20"> {/* add padding-top for fixed navbar */}
-        <Hero />
-        <About />
-        <Experience />
-        <Skills />
-        <Projects />
-        <Education />
-        <Contact />
-      </main>
-      <Footer />
+      <Hero/>
+      <About />
+      <Experience />
+      <Projects />
+      <Skills />
+      <Education />
+      <Contact />
     </>
   );
 }
