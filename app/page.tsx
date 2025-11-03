@@ -8,11 +8,11 @@ import Education from "./components/Education";
 import Contact from "./components/Contact";
 import Footer from "./components/Footer";
 
-export default function Home() {
+export default function Page() {
   return (
-    <div className="dark:bg-gray-900">
+    <>
       <Navbar />
-      <main className="pt-24">
+      <main className="pt-20"> {/* add padding-top for fixed navbar */}
         <Hero />
         <About />
         <Experience />
@@ -22,6 +22,6 @@ export default function Home() {
         <Contact />
       </main>
       <Footer />
-    </div>
+    </>
   );
 }
