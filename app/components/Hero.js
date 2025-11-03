@@ -6,7 +6,9 @@ export default function Hero() {
         Software Engineer | Backend & FinTech Specialist
       </p>
       <div>
-        <a href="#projects" className="bg-indigo-600 text-white px-6 py-3 rounded-md hover:bg-indigo-500 transition">View Projects</a>
+         <a href="#projects" className="bg-gray-800 text-white px-6 py-3 rounded-md hover:bg-gray-700 transition">
+         View Projects
+         </a>
       </div>
     </section>
   );
